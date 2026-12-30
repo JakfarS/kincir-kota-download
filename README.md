@@ -2,13 +2,15 @@
 
 **[Unduh APK Android](https://github.com/JakfarS/kincir-kota-download/releases/latest/download/Kincir-Kota-Jakarta-Android.apk)** · [Catatan rilis](https://github.com/JakfarS/kincir-kota-download/releases/latest)
 
-Unduh langsung dari HP tanpa login ke GitHub. Setelah selesai, buka `Kincir-Kota-Jakarta-Android.apk` untuk memasang game. Kamu bisa memainkannya tanpa koneksi internet.
+Unduh dari HP tanpa login GitHub. Buka `Kincir-Kota-Jakarta-Android.apk` untuk memasang atau memperbarui game. Setelah terpasang, game bisa dimainkan tanpa koneksi internet.
 
-Versi uji **v0.5.0** berukuran **8,45 MB** dan memerlukan Android 8.0 atau lebih baru dengan WebView yang mendukung WebGL. Paket ini memakai tanda tangan pengembangan dan belum diuji di HP fisik.
+## Ikuti Angin
 
-## Cara bermain
+Mulai di Bundaran HI dan ikuti kincir menuju Taman Angin. Mobilmu mengecil dan menyelinap di bawah pagar. Di seberangnya, rumput menjulang seperti hutan. Cari Mutiara Embun di balik akar, lalu seberangi kolam lewat Jembatan Kincir.
 
-1. Pilih mobil kuning berkincir, MPV abu-abu, atau bus kota.
-2. Mulai perjalanan dari Bundaran HI. Kendaraan melaju otomatis.
-3. Geser ke kiri atau kanan untuk pindah lajur. Tahan **REM** untuk memperlambat kendaraan.
-4. Lewati Sarinah dan lanjutkan perjalanan menuju Monas.
+1. Pilih mobil kuning berkincir, MPV abu-abu atau bus kota. Ketuk **Mulai jelajah**.
+2. Tahan satu jari di jalan untuk melaju hingga 100 km/jam. Arahkan jari dari titik sentuh untuk berbelok. Lepaskan agar kendaraan melambat sampai berhenti.
+3. Untuk mencapai Taman Angin, tahan tanpa membelok dengan bantuan arah aktif. Ketuk kompas untuk memilih rute lain. Kalau ingin menyetir sendiri, matikan bantuan arah di **Jeda → Garasi**.
+4. Lihat foto tempat yang kamu temukan di **Jeda → Album**.
+
+APK uji memerlukan Android 8.0 atau lebih baru dan WebView yang mendukung WebGL. Paket memakai tanda tangan pengembangan. Performa di HP fisik belum diukur.
